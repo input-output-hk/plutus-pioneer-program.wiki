@@ -2,7 +2,9 @@
   <br>
   <a href="https://www.youtube.com/@iogacademy"><img src="https://ucarecdn.com/288e5001-d93e-4081-976b-0c6f72cc077e/iohksymbolbig.jpg" alt="IOG Academy on YouTube" width="100"></a>
   <br>
-  Welcome to the Weekly Wrap Ups for the 4ht. Cohort of the Plutus Pioneer Program
+  Welcome to the Weekly Wrap Ups
+  <br>
+  Plutus Pioneer Program 4th. Cohort
   <br>
 </h1>
 
