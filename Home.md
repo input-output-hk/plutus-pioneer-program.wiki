@@ -4,10 +4,10 @@
   <br>
   Welcome to the Weekly Wrap Ups
   <br>
-  Plutus Pioneer Program 4th. Cohort
+  Plutus Pioneer Program 4th  . Cohort
   <br>
 </h1>
 
 Every week, we will share with you the main highlights of every lecture. Stay tuned!
 
-* [Week 1 Wrap Up](Week-1-Wrap-Up.md)
+* [Week 1 Wrap Up](Week-1-Wrap-Up)
