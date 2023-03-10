@@ -15,7 +15,7 @@ Here is a quick recap on the learning outcomes from week 1:
 * Describe the EUTxO model
 * Explain the advantages that EUTxO adds to Cardano for securing transactions
 
-Our Q & A session took place on February, 27th at 5:00 pm GMT. Please take some time to review the [Week 1 Q&A recording](https://us06web.zoom.us/rec/share/xWp9k1DIIX8SklNK_24GW2V53GYEVPxmRiXjDe_d70fCiHKYsVvyfIrG-rwNgM5U.xmO_OQQga_rtVvwl?startTime=1677603630000).
+Our Q & A session took place on February, 28th at 5:00 pm GMT. Please take some time to review the [Week 1 Q&A recording](https://us06web.zoom.us/rec/share/xWp9k1DIIX8SklNK_24GW2V53GYEVPxmRiXjDe_d70fCiHKYsVvyfIrG-rwNgM5U.xmO_OQQga_rtVvwl?startTime=1677603630000).
 
 Are you ready for next week? Let’s take a look ahead to what you will learn:
 
