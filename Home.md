@@ -13,3 +13,5 @@ Every week, we will share with you the main highlights of every lecture. Stay tu
 * [Week 1 Wrap Up](Week-1-Wrap-Up)
 
 * [Week 2 Wrap Up](Week-2-Wrap-Up)
+
+* [Week 3 Wrap Up](Week-3-Wrap-Up)
