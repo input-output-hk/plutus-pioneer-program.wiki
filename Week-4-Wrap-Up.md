@@ -2,7 +2,7 @@
 
 Hello Pioneers 👋!
 
-Congratulations on finishing **week 3** of the 4th iteration of the Plutus Pioneer program.
+Congratulations on finishing **week 4** of the 4th iteration of the Plutus Pioneer program.
 
 We had no lesson this week, but we're thrilled many new people joined the Pioneers program! Our Discord community was super busy, and it's been fantastic to see everyone striving to reach their learning goals. Here's to a week of even more progress and success!
 
