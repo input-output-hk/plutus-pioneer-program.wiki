@@ -14,7 +14,7 @@ Here is a quick recap on the learning outcomes from Lesson 5:
 
 Our Q & A session took place on April, 4th at 5:00 pm GMT. Please take some time to review the [Week 6 Q&A recording](https://youtu.be/9r_8sp1cuxw).
 
-Are you ready for next week? Keep posted on Discord for the announcement of Lesson 5 launching.
+Are you ready for next week? Keep posted on Discord for the announcement of Lesson 6 launching.
 
 Remember that you can follow all the lectures on the [IOG Academy YouTube channel](https://www.youtube.com/@iogacademy) and the [4th iteration Playbook](https://iog-academy.gitbook.io/plutus-pioneers-program-fourth-cohort/), where you will find additional learning resources and links to the resources presented in each lesson.
 
