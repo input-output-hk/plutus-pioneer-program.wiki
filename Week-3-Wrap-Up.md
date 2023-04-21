@@ -1,3 +1,5 @@
+![Week 3 Wrap Up](images/week3-banner.png)
+
 Hello Pioneers 👋!
 
 Congratulations on finishing **week 3** of the 4th iteration of the Plutus Pioneer program.
