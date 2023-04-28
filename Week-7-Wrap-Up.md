@@ -6,7 +6,7 @@ Congratulations on finishing **week 7** of the 4th iteration of the Plutus Pione
 
 This weekly blog wraps up what you learn each week and gives an outline of the content for next week. We hope that you all enjoyed the **sixth lecture** with the team and had a fantastic learning experience!
 
-Here is a quick recap on the learning outcomes from Lesson 5:
+Here is a quick recap on the learning outcomes from Lesson 6:
 
 * Describe monads.
 * Explain the testing workflow for smart contracts.
